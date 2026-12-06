@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="styles.css" integrity="sha384-QL4kWlnmC+rxdcFYfr0vSTC6tZ6fjc9SZZ+izt+jDvoNqDTacxKfJWeq9rns93aJ" crossorigin="anonymous">
 <link rel="stylesheet" href="booking.css" integrity="sha384-TjdtW55OwsTZxI2wG39jqTuJpeHae/EeKV1+no5zXcU1y5onNdvXzGi9vI2E1KBJ" crossorigin="anonymous">
 <script defer src="app.js" integrity="sha384-8UTTntWOtvSPxgs44quR7H5tTqVtFxJfEqHWOuQHwG9xXj8E8ks688odNZApcJlL" crossorigin="anonymous"></script>
-<script defer src="site.bundle.js" integrity="sha384-kcOJ69oT3E9bAOZg9PCDBJxiz6vjl7iBu4VwBc1LmpflB9casS8c0o46HugC59z8" crossorigin="anonymous"></script>
+<script defer src="site.bundle.js" integrity="sha384-BvTvG8Uet++SH/CPBsnse/03R8DEWazqTiJeWOSBWu8m+zNoqJXB37kPcQumnJGr" crossorigin="anonymous"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">К содержимому</a>
@@ -97,7 +97,7 @@
 <p class="pricing-static-note">Все суммы доступны сразу. Включите JavaScript только для быстрого выбора зоны и времени.</p>
 <div class="pricing-static-block" id="pricing-static-pc">
 <h3>ПК — все почасовые тарифы</h3>
-<div class="pricing-static-table-wrap"><table class="pricing-static-table"><caption>Стоимость компьютерных мест в рублях</caption><thead><tr><th scope="col">Зона</th><th scope="col">Начало</th><th scope="col">1 час</th><th scope="col">3 часа</th><th scope="col">5 часов</th><th scope="col">7 часов</th></tr></thead><tbody>
+<div class="pricing-static-table-wrap"><table class="pricing-static-table"><caption>Стоимость компьютерных мест в рублях</caption><thead><tr><th scope="col">Зона</th><th scope="col">Время покупки</th><th scope="col">1 час</th><th scope="col">3 часа</th><th scope="col">5 часов</th><th scope="col">7 часов</th></tr></thead><tbody>
 <tr><th scope="row">Standart</th><td>00:00–16:00</td><td>100 ₽</td><td>270 ₽</td><td>410 ₽</td><td>560 ₽</td></tr>
 <tr><th scope="row">Standart</th><td>16:00–00:00</td><td>120 ₽</td><td>320 ₽</td><td>490 ₽</td><td>680 ₽</td></tr>
 <tr><th scope="row">Standart +</th><td>00:00–16:00</td><td>130 ₽</td><td>360 ₽</td><td>560 ₽</td><td>730 ₽</td></tr>
@@ -108,7 +108,7 @@
 </div>
 <div class="pricing-static-block" id="pricing-static-packages">
 <h3>Пакеты — все зоны</h3>
-<div class="pricing-static-table-wrap"><table class="pricing-static-table"><caption>Готовые сессии в рублях</caption><thead><tr><th scope="col">Пакет</th><th scope="col">Длительность</th><th scope="col">Начало</th><th scope="col">Standart</th><th scope="col">Standart +</th><th scope="col">VIP</th></tr></thead><tbody>
+<div class="pricing-static-table-wrap"><table class="pricing-static-table"><caption>Готовые сессии в рублях</caption><thead><tr><th scope="col">Пакет</th><th scope="col">Длительность</th><th scope="col">Время покупки</th><th scope="col">Standart</th><th scope="col">Standart +</th><th scope="col">VIP</th></tr></thead><tbody>
 <tr><th scope="row">Утро</th><td>3 часа</td><td>10:00-12:00</td><td>180 ₽</td><td>240 ₽</td><td>310 ₽</td></tr>
 <tr><th scope="row">День</th><td>7 часов</td><td>12:00-16:00</td><td>490 ₽</td><td>640 ₽</td><td>770 ₽</td></tr>
 <tr><th scope="row">Ночь</th><td>10 часов</td><td>22:00-1:00</td><td>500 ₽</td><td>650 ₽</td><td>850 ₽</td></tr>
@@ -129,7 +129,7 @@
 <div class="pricing-panel-heading"><div><p class="pricing-panel-kicker">01 / ПОЧАСОВАЯ ИГРА</p><h3>Твой темп. Твоя зона.</h3></div><p>Выбирай время<br>для своей игры.</p></div>
 <div class="price-controls">
 <div class="filter-block"><span class="filter-label" id="zone-filter-label">КОМПЬЮТЕРНАЯ ЗОНА</span><div class="zone-options" id="zone-options" role="group" aria-labelledby="zone-filter-label"></div></div>
-<div class="filter-block"><span class="filter-label" id="period-filter-label">ВРЕМЯ НАЧАЛА</span><div class="period-options" id="period-options" role="group" aria-labelledby="period-filter-label"></div></div>
+<div class="filter-block"><span class="filter-label" id="period-filter-label">ВРЕМЯ ПОКУПКИ</span><div class="period-options" id="period-options" role="group" aria-labelledby="period-filter-label"></div></div>
 </div>
 <p id="pricing-selection" class="pricing-selection" aria-live="polite"></p>
 <div class="price-grid" id="price-grid"></div>
